@@ -1,0 +1,31 @@
+{
+  "reddit": {
+    "enabled": true,
+    "queries": [
+      "VPN blocked Russia",
+      "VPN mobile network not working",
+      "VPN split tunneling banks",
+      "VLESS Reality VPN",
+      "VPN whitelist SmartRoute",
+      "VPN trial pricing devices",
+      "NordVPN OR ProtonVPN OR Surfshark OR Mullvad OR ExpressVPN",
+      "Amnezia VPN OR Outline VPN"
+    ],
+    "subreddits": [
+      "VPN",
+      "vpnreviews",
+      "PrivacyGuides",
+      "WireGuard",
+      "selfhosted"
+    ],
+    "sort": "new",
+    "time_filter": "month",
+    "posts_per_query": 25,
+    "comments_per_post": 15,
+    "max_posts_with_comments": 15
+  },
+  "storage": {
+    "raw_retention_hours": 48
+  }
+}
+

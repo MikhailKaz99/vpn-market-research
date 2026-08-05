@@ -1,0 +1,9 @@
+.env
+.DS_Store
+*.sqlite3
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+outputs/
+*-verification*.json
